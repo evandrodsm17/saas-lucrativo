@@ -3,6 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Pontual — O que você precisa, perto de você",
+  icons: { icon: "/brand/logo-mark.png" },
   description: "A plataforma local para serviços, vagas e cursos.",
 };
 
