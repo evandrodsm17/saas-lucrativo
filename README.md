@@ -43,3 +43,7 @@ npm run build
 ## Rollback
 
 O rollback de código pode ser feito voltando a imagem anterior e executando `docker compose up -d --no-deps app`. As migrations são somente aditivas nesta primeira versão; não apague o volume do PostgreSQL para reverter. Antes de qualquer migration destrutiva futura, faça um dump do banco e teste a restauração em um volume separado.
+
+## Deploy automático
+
+Na VPS Linux, siga [o guia de instalação do serviço systemd](docs/deploy-vps.md). O timer consulta a main a cada minuto, preserva o volume do banco e atualiza somente o app Pontual após build bem-sucedido.
